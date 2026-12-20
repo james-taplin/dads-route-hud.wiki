@@ -1,4 +1,4 @@
-# Settings: HUD layout — windows
+# Settings: HUD layout (windows)
 
 These options are in the **HUD layout** box. They control the windows, their size and their opacity.
 
@@ -9,10 +9,10 @@ These options are in the **HUD layout** box. They control the windows, their siz
 | **Show HUD window** | On / Off | On | Shows or hides the main HUD window. |
 | **Driving strip / Compact columns** | Choice | Driving strip | **Driving strip** puts metrics in a horizontal row. **Compact columns** puts metrics in columns. |
 | **Metric columns (1-8)** | 1 to 8 | 2 | The number of metric columns. You can set the column of each metric in [[Driving metrics|Settings-Driving-metrics]]. |
-| **Separate all three sections** | Button | — | Puts the metrics, the route graph and the route list with train details in three windows. |
+| **Separate all three sections** | Button | - | Puts the metrics, the route graph and the route list with train details in three windows. |
 | **Metrics attached / Metrics in own window** | Choice | Attached | Keeps the metrics in the HUD, or puts them in a separate window. |
 | **Show metrics window** | On / Off | On | Shows or hides the separate metrics window. Shows only when the metrics have their own window. |
-| **Top tape / Bottom tape** | Buttons | — | Puts the metrics in a wide, thin window at the top or bottom of the screen. |
+| **Top tape / Bottom tape** | Buttons | - | Puts the metrics in a wide, thin window at the top or bottom of the screen. |
 | **Route window: Attached to HUD / Detached window** | Choice | Attached | Keeps the route in the HUD, or puts it in a separate window. |
 | **Show separate route window** | On / Off | On | Shows or hides the separate route window. Shows only when the route is detached. |
 

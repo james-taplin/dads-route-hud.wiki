@@ -1,4 +1,4 @@
-# Settings: HUD layout — route display
+# Settings: HUD layout (route display)
 
 These options are in the **HUD layout** box. They control how the route shows.
 

@@ -1,4 +1,4 @@
-# Settings: HUD layout — event types
+# Settings: HUD layout (event types)
 
 These options are under **Displayed event types** in the **HUD layout** box. They select which events show in the route list and on the graph.
 
